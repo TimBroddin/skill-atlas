@@ -48,3 +48,7 @@ Config files and skill folders are copied to `~/Library/Application Support/Skil
     NOTARY_PROFILE=<keychain profile> scripts/release.sh --publish
 
 Signs with your Developer ID, notarizes, and publishes a DMG. Set the version in `scripts/build-app.sh`. Setup is described in the script.
+
+## License
+
+[MIT](LICENSE). Uses [TOMLDecoder](https://github.com/dduan/TOMLDecoder), also MIT.
