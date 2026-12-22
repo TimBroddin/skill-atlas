@@ -1,0 +1,97 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.10000,0.27000,0.33000,1.00000",
+      "srgb:0.03000,0.10000,0.15000,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "name": "Pin",
+      "layers": [
+        {
+          "image-name": "pin.svg",
+          "name": "pin",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Map",
+      "layers": [
+        {
+          "image-name": "sheet-top.svg",
+          "name": "sheet-top",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Middle",
+      "layers": [
+        {
+          "image-name": "sheet-mid.svg",
+          "name": "sheet-mid",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Bottom",
+      "layers": [
+        {
+          "image-name": "sheet-low.svg",
+          "name": "sheet-low",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
